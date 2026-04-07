@@ -1,0 +1,10 @@
+{
+  "name": "tp1-javascript",
+  "version": "1.0.0",
+  "description": "Trabajo Práctico JavaScript - API Fetch y File System",
+  "main": "tp1.js",
+  "scripts": {
+    "start": "node tp1.js"
+  },
+  "type": "commonjs"
+}
